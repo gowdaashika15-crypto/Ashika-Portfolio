@@ -120,24 +120,4 @@ All personal details are in plain HTML — no config files to hunt through.
 - **Data Analytics** — Infosys Springboard
 - **Machine Learning Specialization** — Coursera / deeplearning.ai
 
----
 
-## Design System
-
-| Token | Value | Used for |
-|---|---|---|
-| `--void` | `#060910` | Page background |
-| `--cyan` | `#00d4ff` | Primary accent, links, borders |
-| `--violet` | `#7c3aed` | Secondary accent, timeline |
-| `--green` | `#00ff88` | ML/data tags, scan effects |
-| Orbitron | Display font | Headings, logo |
-| Inter | Body font | All body copy |
-| JetBrains Mono | Code font | Labels, tags, nav links |
-
----
-
-<div align="center">
-
-**Version 1.0.0-beta** · Built by Ashika Manjunath · 2025
-
-</div>
